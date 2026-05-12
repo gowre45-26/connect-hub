@@ -1,6 +1,7 @@
+
 # connect-hub
 # Social Media App 🌐
-
+this project was created for CodeAlpha internship task
 This is a simple Social Media Web Application created using HTML, CSS, and JavaScript.
 
 Users can create posts, like posts, delete posts, and search posts easily.
